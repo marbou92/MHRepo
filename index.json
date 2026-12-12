@@ -11,20 +11,20 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.all.comixto",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.comixto-v1.4.53-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.comixto-v1.4.54-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/comixto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.comixto-v1.4.53.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.comixto-v1.4.54.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "1040053",
-        "versionName": "1.4.53",
+        "versionCode": "1040054",
+        "versionName": "1.4.54",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "5988840660094806119",
             "name": "Comix",
             "language": "all",
-            "homeUrl": "https://comix.to",
+            "homeUrl": "https://comix.li",
             "mirrorUrls": []
           }
         ]
@@ -952,13 +952,13 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangafire-v1.4.6-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangafire-v1.4.7-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/mangafire/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangafire-v1.4.6.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangafire-v1.4.7.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "1040006",
-        "versionName": "1.4.6",
+        "versionCode": "1040007",
+        "versionName": "1.4.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1016,13 +1016,13 @@
         "name": "ManhuaRMTL",
         "packageName": "eu.kanade.tachiyomi.extension.all.manhuarmtl",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.manhuarmtl-v1.6.116-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.manhuarmtl-v1.6.118-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/manhuarmtl/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.manhuarmtl-v1.6.116.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.manhuarmtl-v1.6.118.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "116",
-        "versionName": "1.6.116",
+        "versionCode": "118",
+        "versionName": "1.6.118",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1038,13 +1038,13 @@
         "name": "Swarm",
         "packageName": "eu.kanade.tachiyomi.extension.all.swarm",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.swarm-v1.4.8-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.swarm-v1.4.9-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/swarm/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.swarm-v1.4.8.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.swarm-v1.4.9.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "1040008",
-        "versionName": "1.4.8",
+        "versionCode": "1040009",
+        "versionName": "1.4.9",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1224,13 +1224,13 @@
         "name": "Kawaiimanga",
         "packageName": "eu.kanade.tachiyomi.extension.ar.kawaiimanga",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.kawaiimanga-v1.6.4-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.kawaiimanga-v1.6.5-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/kawaiimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.kawaiimanga-v1.6.4.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.kawaiimanga-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060004",
-        "versionName": "1.6.4",
+        "versionCode": "1060005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1296,13 +1296,13 @@
         "name": "MangaSwat",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangaswat",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangaswat-v1.6.4-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangaswat-v1.6.6-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/mangaswat/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangaswat-v1.6.4.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangaswat-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060004",
-        "versionName": "1.6.4",
+        "versionCode": "1060006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1362,13 +1362,13 @@
         "name": "ProComic",
         "packageName": "eu.kanade.tachiyomi.extension.ar.procomic",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.procomic-v1.6.56-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.procomic-v1.6.57-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/procomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.procomic-v1.6.56.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.procomic-v1.6.57.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060056",
-        "versionName": "1.6.56",
+        "versionCode": "1060057",
+        "versionName": "1.6.57",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1428,20 +1428,20 @@
         "name": "Kagane",
         "packageName": "eu.kanade.tachiyomi.extension.en.kagane",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.kagane-v1.6.52-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.kagane-v1.6.53-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/kagane/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.kagane-v1.6.52.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.kagane-v1.6.53.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060052",
-        "versionName": "1.6.52",
+        "versionCode": "1060053",
+        "versionName": "1.6.53",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "4024736764982024684",
             "name": "Kagane",
             "language": "en",
-            "homeUrl": "https://kagane.si",
+            "homeUrl": "https://kagane.moe",
             "mirrorUrls": []
           }
         ]
@@ -1450,13 +1450,13 @@
         "name": "MangaGo",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangago",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mangago-v1.4.5-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mangago-v1.4.7-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/mangago/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mangago-v1.4.5.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mangago-v1.4.7.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "1040005",
-        "versionName": "1.4.5",
+        "versionCode": "1040007",
+        "versionName": "1.4.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
