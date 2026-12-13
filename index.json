@@ -11,13 +11,13 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.all.comixto",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.comixto-v1.4.54-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.comixto-v1.4.55-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/comixto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.comixto-v1.4.54.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.comixto-v1.4.55.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "1040054",
-        "versionName": "1.4.54",
+        "versionCode": "1040055",
+        "versionName": "1.4.55",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -952,13 +952,13 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangafire-v1.4.7-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangafire-v1.4.8-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/mangafire/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangafire-v1.4.7.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangafire-v1.4.8.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "1040007",
-        "versionName": "1.4.7",
+        "versionCode": "1040008",
+        "versionName": "1.4.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1016,13 +1016,13 @@
         "name": "ManhuaRMTL",
         "packageName": "eu.kanade.tachiyomi.extension.all.manhuarmtl",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.manhuarmtl-v1.6.119-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.manhuarmtl-v1.6.122-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/manhuarmtl/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.manhuarmtl-v1.6.119.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.manhuarmtl-v1.6.122.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "119",
-        "versionName": "1.6.119",
+        "versionCode": "122",
+        "versionName": "1.6.122",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1268,23 +1268,23 @@
         "name": "Mangalek",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangalek",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangalek-v1.6.60-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangalek-v1.6.62-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/mangalek/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangalek-v1.6.60.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangalek-v1.6.62.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "60",
-        "versionName": "1.6.60",
+        "versionCode": "62",
+        "versionName": "1.6.62",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "2935466071164793385",
             "name": "Mangalek",
             "language": "ar",
-            "homeUrl": "https://mangalik.net",
+            "homeUrl": "https://lekmanga.online",
             "mirrorUrls": [
-              "https://mangalik.net",
               "https://lekmanga.online",
+              "https://mangalik.net",
               "https://like-manga.net",
               "https://lekmanga.site",
               "https://manga-leko.site"
@@ -1362,13 +1362,13 @@
         "name": "ProComic",
         "packageName": "eu.kanade.tachiyomi.extension.ar.procomic",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.procomic-v1.6.57-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.procomic-v1.6.58-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/procomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.procomic-v1.6.57.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.procomic-v1.6.58.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060057",
-        "versionName": "1.6.57",
+        "versionCode": "1060058",
+        "versionName": "1.6.58",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1428,13 +1428,13 @@
         "name": "Kagane",
         "packageName": "eu.kanade.tachiyomi.extension.en.kagane",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.kagane-v1.6.54-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.kagane-v1.6.55-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/kagane/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.kagane-v1.6.54.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.kagane-v1.6.55.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060054",
-        "versionName": "1.6.54",
+        "versionCode": "1060055",
+        "versionName": "1.6.55",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1450,13 +1450,13 @@
         "name": "MangaGo",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangago",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mangago-v1.4.8-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mangago-v1.4.11-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/mangago/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mangago-v1.4.8.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mangago-v1.4.11.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "1040008",
-        "versionName": "1.4.8",
+        "versionCode": "1040011",
+        "versionName": "1.4.11",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1494,13 +1494,13 @@
         "name": "MKissa",
         "packageName": "eu.kanade.tachiyomi.extension.en.mkissa",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mkissa-v1.6.25-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mkissa-v1.6.26-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/mkissa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mkissa-v1.6.25.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mkissa-v1.6.26.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060025",
-        "versionName": "1.6.25",
+        "versionCode": "1060026",
+        "versionName": "1.6.26",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1516,13 +1516,13 @@
         "name": "Toonz",
         "packageName": "eu.kanade.tachiyomi.extension.en.toonz",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.toonz-v1.4.7-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.toonz-v1.4.9-release.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/toonz/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.toonz-v1.4.7.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.toonz-v1.4.9.jar"
         },
         "extensionLib": "1.4",
-        "versionCode": "1040007",
-        "versionName": "1.4.7",
+        "versionCode": "1040009",
+        "versionName": "1.4.9",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
