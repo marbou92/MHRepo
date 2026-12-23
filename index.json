@@ -11,13 +11,13 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.all.comixto",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.comixto-v1.4.55-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.comixto-v1.6.55.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/comixto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.comixto-v1.4.55.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.comixto-v1.6.55.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040055",
-        "versionName": "1.4.55",
+        "extensionLib": "1.6",
+        "versionCode": "1060055",
+        "versionName": "1.6.55",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -33,146 +33,307 @@
         "name": "MangaBall",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangaball",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangaball-v1.6.14-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangaball-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/mangaball/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangaball-v1.6.14.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangaball-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060014",
-        "versionName": "1.6.14",
+        "versionCode": "1060015",
+        "versionName": "1.6.15",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
-            "id": "4778354629668307586",
+            "id": "1639769448085328796",
             "name": "MangaBall",
-            "language": "en",
-            "homeUrl": "https://mangaball.com",
+            "language": "ar",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "7216119557582772806",
+            "id": "3799296040499319004",
             "name": "MangaBall",
-            "language": "es",
-            "homeUrl": "https://mangaball.com",
+            "language": "bg",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "9047479630272065035",
+            "id": "7602930967706276798",
             "name": "MangaBall",
-            "language": "pt-BR",
-            "homeUrl": "https://mangaball.com",
+            "language": "bn",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "2890754773479977177",
+            "id": "6191320773601251522",
             "name": "MangaBall",
-            "language": "fr",
-            "homeUrl": "https://mangaball.com",
+            "language": "ca",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "3079870413557786275",
+            "name": "MangaBall",
+            "language": "cs",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "5882803072328739380",
+            "name": "MangaBall",
+            "language": "da",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
             "id": "3047672457902572620",
             "name": "MangaBall",
             "language": "de",
-            "homeUrl": "https://mangaball.com",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "3756127549733576621",
+            "id": "2068718478399004966",
             "name": "MangaBall",
-            "language": "it",
-            "homeUrl": "https://mangaball.com",
+            "language": "el",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "1576360898828695203",
+            "id": "4778354629668307586",
             "name": "MangaBall",
-            "language": "ru",
-            "homeUrl": "https://mangaball.com",
+            "language": "en",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "222802776973405971",
+            "id": "7216119557582772806",
             "name": "MangaBall",
-            "language": "tr",
-            "homeUrl": "https://mangaball.com",
+            "language": "es",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "1639769448085328796",
+            "id": "4716325704285393243",
             "name": "MangaBall",
-            "language": "ar",
-            "homeUrl": "https://mangaball.com",
+            "language": "fa",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "5161012395177441382",
+            "id": "8627888358304989843",
             "name": "MangaBall",
-            "language": "id",
-            "homeUrl": "https://mangaball.com",
+            "language": "fi",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "4387093693108560178",
+            "id": "2890754773479977177",
             "name": "MangaBall",
-            "language": "th",
-            "homeUrl": "https://mangaball.com",
+            "language": "fr",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "6844051724040869013",
+            "id": "753191800599091564",
             "name": "MangaBall",
-            "language": "vi",
-            "homeUrl": "https://mangaball.com",
+            "language": "he",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
             "id": "8073026486571375194",
             "name": "MangaBall",
             "language": "hi",
-            "homeUrl": "https://mangaball.com",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "7578651823909465040",
+            "id": "5936736874019035081",
             "name": "MangaBall",
-            "language": "tl",
-            "homeUrl": "https://mangaball.com",
+            "language": "hu",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "5161012395177441382",
+            "name": "MangaBall",
+            "language": "id",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "3756127549733576621",
+            "name": "MangaBall",
+            "language": "it",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "8510989615449921406",
+            "name": "MangaBall",
+            "language": "is",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "2106476967728728092",
+            "name": "MangaBall",
+            "language": "ja",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
             "id": "6358887212096359417",
             "name": "MangaBall",
             "language": "ko",
-            "homeUrl": "https://mangaball.com",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "5442378990223605095",
+            "id": "2735813265517803451",
             "name": "MangaBall",
-            "language": "zh",
-            "homeUrl": "https://mangaball.com",
+            "language": "kn",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
-            "id": "4724203604206181805",
+            "id": "3728772821899488669",
             "name": "MangaBall",
-            "language": "pl",
-            "homeUrl": "https://mangaball.com",
+            "language": "ml",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "577315855831562558",
+            "name": "MangaBall",
+            "language": "ms",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "9215289234674228919",
+            "name": "MangaBall",
+            "language": "ne",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
             "id": "1377208064890437005",
             "name": "MangaBall",
             "language": "nl",
-            "homeUrl": "https://mangaball.com",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "6981761205605042459",
+            "name": "MangaBall",
+            "language": "no",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "4724203604206181805",
+            "name": "MangaBall",
+            "language": "pl",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "9047479630272065035",
+            "name": "MangaBall",
+            "language": "pt-BR",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "1229379920384409932",
+            "name": "MangaBall",
+            "language": "ro",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "1576360898828695203",
+            "name": "MangaBall",
+            "language": "ru",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "8572630351036291079",
+            "name": "MangaBall",
+            "language": "sk",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "2589397781876452707",
+            "name": "MangaBall",
+            "language": "sl",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "5801394816779685758",
+            "name": "MangaBall",
+            "language": "sq",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "8050398790733569861",
+            "name": "MangaBall",
+            "language": "sr",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "4895014829133272379",
+            "name": "MangaBall",
+            "language": "sv",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "3979881493138712430",
+            "name": "MangaBall",
+            "language": "ta",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "4387093693108560178",
+            "name": "MangaBall",
+            "language": "th",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "222802776973405971",
+            "name": "MangaBall",
+            "language": "tr",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           },
           {
             "id": "1304775841055711937",
             "name": "MangaBall",
             "language": "uk",
-            "homeUrl": "https://mangaball.com",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "6844051724040869013",
+            "name": "MangaBall",
+            "language": "vi",
+            "homeUrl": "https://mangaball.net",
+            "mirrorUrls": []
+          },
+          {
+            "id": "5442378990223605095",
+            "name": "MangaBall",
+            "language": "zh",
+            "homeUrl": "https://mangaball.net",
             "mirrorUrls": []
           }
         ]
@@ -181,13 +342,13 @@
         "name": "MangaDot",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangadot",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangadot-v1.6.5-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangadot-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/mangadot/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangadot-v1.6.5.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangadot-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060005",
-        "versionName": "1.6.5",
+        "versionCode": "1060006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -952,26 +1113,19 @@
         "name": "MangaFire",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangafire",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangafire-v1.4.8-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.mangafire-v1.6.44.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/mangafire/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangafire-v1.4.8.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.mangafire-v1.6.44.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040008",
-        "versionName": "1.4.8",
+        "extensionLib": "1.6",
+        "versionCode": "1060044",
+        "versionName": "1.6.44",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "6084907896154116083",
             "name": "MangaFire",
             "language": "en",
-            "homeUrl": "https://mangafire.to",
-            "mirrorUrls": []
-          },
-          {
-            "id": "6228021941803932286",
-            "name": "MangaFire",
-            "language": "fr",
             "homeUrl": "https://mangafire.to",
             "mirrorUrls": []
           },
@@ -983,9 +1137,23 @@
             "mirrorUrls": []
           },
           {
-            "id": "6290895191263374462",
+            "id": "3849324770075062403",
             "name": "MangaFire",
-            "language": "es-la",
+            "language": "es-419",
+            "homeUrl": "https://mangafire.to",
+            "mirrorUrls": []
+          },
+          {
+            "id": "6228021941803932286",
+            "name": "MangaFire",
+            "language": "fr",
+            "homeUrl": "https://mangafire.to",
+            "mirrorUrls": []
+          },
+          {
+            "id": "524110931382140732",
+            "name": "MangaFire",
+            "language": "ja",
             "homeUrl": "https://mangafire.to",
             "mirrorUrls": []
           },
@@ -997,16 +1165,9 @@
             "mirrorUrls": []
           },
           {
-            "id": "7966476554208423942",
+            "id": "7842137233968841729",
             "name": "MangaFire",
-            "language": "pt-br",
-            "homeUrl": "https://mangafire.to",
-            "mirrorUrls": []
-          },
-          {
-            "id": "524110931382140732",
-            "name": "MangaFire",
-            "language": "ja",
+            "language": "pt-BR",
             "homeUrl": "https://mangafire.to",
             "mirrorUrls": []
           }
@@ -1016,13 +1177,13 @@
         "name": "ManhuaRMTL",
         "packageName": "eu.kanade.tachiyomi.extension.all.manhuarmtl",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.manhuarmtl-v1.6.122-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.manhuarmtl-v1.6.132.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/manhuarmtl/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.manhuarmtl-v1.6.122.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.manhuarmtl-v1.6.132.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "122",
-        "versionName": "1.6.122",
+        "versionCode": "1060132",
+        "versionName": "1.6.132",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1038,33 +1199,19 @@
         "name": "Swarm",
         "packageName": "eu.kanade.tachiyomi.extension.all.swarm",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.swarm-v1.4.9-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.swarm-v1.6.0.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/swarm/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.swarm-v1.4.9.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.swarm-v1.6.0.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040009",
-        "versionName": "1.4.9",
+        "extensionLib": "1.6",
+        "versionCode": "1060000",
+        "versionName": "1.6.0",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "7695050792030357361",
             "name": "Swarm",
             "language": "en",
-            "homeUrl": "https://swarm.ws",
-            "mirrorUrls": []
-          },
-          {
-            "id": "6651925182941355310",
-            "name": "Swarm",
-            "language": "fr",
-            "homeUrl": "https://swarm.ws",
-            "mirrorUrls": []
-          },
-          {
-            "id": "2236853770149754070",
-            "name": "Swarm",
-            "language": "ar",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
           },
@@ -1076,16 +1223,16 @@
             "mirrorUrls": []
           },
           {
-            "id": "3580383655929220891",
+            "id": "8444178327069169054",
             "name": "Swarm",
-            "language": "es-la",
+            "language": "es-419",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
           },
           {
-            "id": "8585279583517887867",
+            "id": "6651925182941355310",
             "name": "Swarm",
-            "language": "pt-br",
+            "language": "fr",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
           },
@@ -1097,23 +1244,23 @@
             "mirrorUrls": []
           },
           {
-            "id": "1130156635017499693",
+            "id": "3833934207520015622",
             "name": "Swarm",
-            "language": "th",
+            "language": "ko",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
           },
           {
-            "id": "2686427454710368146",
+            "id": "7891324774646423787",
             "name": "Swarm",
-            "language": "vi",
+            "language": "pl",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
           },
           {
-            "id": "8800126243432184157",
+            "id": "2379543450603951409",
             "name": "Swarm",
-            "language": "tr",
+            "language": "pt-BR",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
           },
@@ -1125,16 +1272,23 @@
             "mirrorUrls": []
           },
           {
-            "id": "8393592228176865578",
+            "id": "1130156635017499693",
             "name": "Swarm",
-            "language": "de",
+            "language": "th",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
           },
           {
-            "id": "5984944713048868598",
+            "id": "8800126243432184157",
             "name": "Swarm",
-            "language": "it",
+            "language": "tr",
+            "homeUrl": "https://swarm.ws",
+            "mirrorUrls": []
+          },
+          {
+            "id": "2686427454710368146",
+            "name": "Swarm",
+            "language": "vi",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
           },
@@ -1144,13 +1298,6 @@
             "language": "zh",
             "homeUrl": "https://swarm.ws",
             "mirrorUrls": []
-          },
-          {
-            "id": "7891324774646423787",
-            "name": "Swarm",
-            "language": "pl",
-            "homeUrl": "https://swarm.ws",
-            "mirrorUrls": []
           }
         ]
       },
@@ -1158,13 +1305,13 @@
         "name": "XComic",
         "packageName": "eu.kanade.tachiyomi.extension.all.xcomic",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.xcomic-v1.4.7-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-all.xcomic-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/all/xcomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.xcomic-v1.4.7.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-all.xcomic-v1.6.12.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040007",
-        "versionName": "1.4.7",
+        "extensionLib": "1.6",
+        "versionCode": "1060012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1172,7 +1319,770 @@
             "name": "XComic",
             "language": "all",
             "homeUrl": "https://xcomic.me",
-            "mirrorUrls": []
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1951931397842101209",
+            "name": "XComic",
+            "language": "en",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2216072015554312879",
+            "name": "XComic",
+            "language": "fr",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "572420542053895720",
+            "name": "XComic",
+            "language": "es",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "6439485858797526203",
+            "name": "XComic",
+            "language": "es-419",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "8533093209370387548",
+            "name": "XComic",
+            "language": "pt",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1660243857802336382",
+            "name": "XComic",
+            "language": "pt-BR",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "8216866031691391623",
+            "name": "XComic",
+            "language": "ja",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "6880113725177268823",
+            "name": "XComic",
+            "language": "ko",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2745995474917358674",
+            "name": "XComic",
+            "language": "zh",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7613068814739763778",
+            "name": "XComic",
+            "language": "zh-Hant",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "6988172276198305441",
+            "name": "XComic",
+            "language": "ru",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "3342417417593468107",
+            "name": "XComic",
+            "language": "id",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5728564989597951801",
+            "name": "XComic",
+            "language": "af",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5553485924656356372",
+            "name": "XComic",
+            "language": "sq",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1056878809650357054",
+            "name": "XComic",
+            "language": "ar",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5327289751828743191",
+            "name": "XComic",
+            "language": "az",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7523608306021299096",
+            "name": "XComic",
+            "language": "be",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "6254472971589097316",
+            "name": "XComic",
+            "language": "bn",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2273537187174793317",
+            "name": "XComic",
+            "language": "bg",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "4724913414181893079",
+            "name": "XComic",
+            "language": "my",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7688084400938949137",
+            "name": "XComic",
+            "language": "km",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1397059280149027571",
+            "name": "XComic",
+            "language": "ca",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "6682070255174061291",
+            "name": "XComic",
+            "language": "ceb",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2613927518629217319",
+            "name": "XComic",
+            "language": "hr",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "4176156175816655300",
+            "name": "XComic",
+            "language": "cs",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7194363928743278896",
+            "name": "XComic",
+            "language": "cv",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "4542123677259112068",
+            "name": "XComic",
+            "language": "da",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5159790660090858526",
+            "name": "XComic",
+            "language": "nl",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "4237179401763840936",
+            "name": "XComic",
+            "language": "et",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2125420972287630427",
+            "name": "XComic",
+            "language": "eo",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "8171598833682246858",
+            "name": "XComic",
+            "language": "eu",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5444937582138684030",
+            "name": "XComic",
+            "language": "fil",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "4278174372753762939",
+            "name": "XComic",
+            "language": "fi",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1259989312146662534",
+            "name": "XComic",
+            "language": "ka",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "780073044470059268",
+            "name": "XComic",
+            "language": "de",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2610384477305802087",
+            "name": "XComic",
+            "language": "el",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1260385570722906246",
+            "name": "XComic",
+            "language": "gu",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1981608347047307401",
+            "name": "XComic",
+            "language": "he",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "3943603818795183482",
+            "name": "XComic",
+            "language": "hi",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1768336766100079834",
+            "name": "XComic",
+            "language": "hu",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "8671928911161063890",
+            "name": "XComic",
+            "language": "is",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "6247109808466815737",
+            "name": "XComic",
+            "language": "ga",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "39492592969752036",
+            "name": "XComic",
+            "language": "gl",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7006606499227655211",
+            "name": "XComic",
+            "language": "it",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "9103598443106676547",
+            "name": "XComic",
+            "language": "jv",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5662825458844463537",
+            "name": "XComic",
+            "language": "kk",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5513250945759736859",
+            "name": "XComic",
+            "language": "la",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5873548813612603937",
+            "name": "XComic",
+            "language": "lv",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7669766997961625074",
+            "name": "XComic",
+            "language": "lt",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7225841250679865793",
+            "name": "XComic",
+            "language": "ms",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "9161882230332210842",
+            "name": "XComic",
+            "language": "ml",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "8815142912334455952",
+            "name": "XComic",
+            "language": "mr",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2785458817444909955",
+            "name": "XComic",
+            "language": "mo",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2969083037541457169",
+            "name": "XComic",
+            "language": "mn",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7708594112065781714",
+            "name": "XComic",
+            "language": "ne",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2990284342797257304",
+            "name": "XComic",
+            "language": "no",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "771703135489548626",
+            "name": "XComic",
+            "language": "fa",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "847318645250524482",
+            "name": "XComic",
+            "language": "pl",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "4676314052275465233",
+            "name": "XComic",
+            "language": "ro",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "3866187795273682124",
+            "name": "XComic",
+            "language": "sr",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2763632522440069842",
+            "name": "XComic",
+            "language": "sh",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2334798442696489929",
+            "name": "XComic",
+            "language": "ss",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "837476130197093292",
+            "name": "XComic",
+            "language": "si",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2930316817181494078",
+            "name": "XComic",
+            "language": "sk",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "340134905673471737",
+            "name": "XComic",
+            "language": "sl",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5793474496376459492",
+            "name": "XComic",
+            "language": "sv",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "5554000687864573164",
+            "name": "XComic",
+            "language": "ta",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "3308329928237254709",
+            "name": "XComic",
+            "language": "te",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "6507587179337765602",
+            "name": "XComic",
+            "language": "th",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "6593451456647607548",
+            "name": "XComic",
+            "language": "tr",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2213301583269440589",
+            "name": "XComic",
+            "language": "uk",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "1367173742044652281",
+            "name": "XComic",
+            "language": "ur",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2649592580793982649",
+            "name": "XComic",
+            "language": "uz",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "4245057044546585936",
+            "name": "XComic",
+            "language": "vi",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "7623598553676151454",
+            "name": "XComic",
+            "language": "zu",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
+          },
+          {
+            "id": "2042352429095291511",
+            "name": "XComic",
+            "language": "other",
+            "homeUrl": "https://xcomic.me",
+            "mirrorUrls": [
+              "https://xcomic.me",
+              "https://comik.to"
+            ]
           }
         ]
       },
@@ -1180,13 +2090,13 @@
         "name": "Azora",
         "packageName": "eu.kanade.tachiyomi.extension.ar.azora",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.azora-v1.6.31-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.azora-v1.6.77.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/azora/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.azora-v1.6.31.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.azora-v1.6.77.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "31",
-        "versionName": "1.6.31",
+        "versionCode": "1060077",
+        "versionName": "1.6.77",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1202,13 +2112,13 @@
         "name": "Hijala",
         "packageName": "eu.kanade.tachiyomi.extension.ar.hijala",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.hijala-v1.6.3-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.hijala-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/hijala/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.hijala-v1.6.3.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.hijala-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "3",
-        "versionName": "1.6.3",
+        "versionCode": "1060006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1224,13 +2134,13 @@
         "name": "Kawaiimanga",
         "packageName": "eu.kanade.tachiyomi.extension.ar.kawaiimanga",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.kawaiimanga-v1.6.5-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.kawaiimanga-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/kawaiimanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.kawaiimanga-v1.6.5.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.kawaiimanga-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060005",
-        "versionName": "1.6.5",
+        "versionCode": "1060006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1246,13 +2156,13 @@
         "name": "MangaDar",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangadar",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangadar-v1.6.7-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangadar-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/mangadar/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangadar-v1.6.7.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangadar-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060007",
-        "versionName": "1.6.7",
+        "versionCode": "1060008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1268,21 +2178,22 @@
         "name": "Mangalek",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangalek",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangalek-v1.6.62-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangalek-v1.6.81.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/mangalek/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangalek-v1.6.62.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangalek-v1.6.81.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "62",
-        "versionName": "1.6.62",
+        "versionCode": "1060081",
+        "versionName": "1.6.81",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "2935466071164793385",
             "name": "Mangalek",
             "language": "ar",
-            "homeUrl": "https://lekmanga.online",
+            "homeUrl": "https://mangaleknet.com",
             "mirrorUrls": [
+              "https://mangaleknet.com",
               "https://lekmanga.online",
               "https://mangalik.net",
               "https://like-manga.net",
@@ -1296,13 +2207,13 @@
         "name": "MangaSwat",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangaswat",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangaswat-v1.6.6-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangaswat-v1.6.65.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/mangaswat/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangaswat-v1.6.6.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangaswat-v1.6.65.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060006",
-        "versionName": "1.6.6",
+        "versionCode": "1060065",
+        "versionName": "1.6.65",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1318,13 +2229,13 @@
         "name": "MangaTek",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangatek",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangatek-v1.6.12-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangatek-v1.6.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/mangatek/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangatek-v1.6.12.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangatek-v1.6.16.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060012",
-        "versionName": "1.6.12",
+        "versionCode": "1060016",
+        "versionName": "1.6.16",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1340,13 +2251,13 @@
         "name": "MangaTime",
         "packageName": "eu.kanade.tachiyomi.extension.ar.mangatime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangatime-v1.6.5-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.mangatime-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/mangatime/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangatime-v1.6.5.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.mangatime-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060005",
-        "versionName": "1.6.5",
+        "versionCode": "1060006",
+        "versionName": "1.6.6",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1362,20 +2273,20 @@
         "name": "ProComic",
         "packageName": "eu.kanade.tachiyomi.extension.ar.procomic",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.procomic-v1.6.58-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.procomic-v1.6.59.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/procomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.procomic-v1.6.58.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.procomic-v1.6.59.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060058",
-        "versionName": "1.6.58",
+        "versionCode": "1060059",
+        "versionName": "1.6.59",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "6818345659309721544",
             "name": "ProComic",
             "language": "ar",
-            "homeUrl": "https://procomic.net",
+            "homeUrl": "https://procomic.pro",
             "mirrorUrls": []
           }
         ]
@@ -1384,20 +2295,20 @@
         "name": "Team X",
         "packageName": "eu.kanade.tachiyomi.extension.ar.teamx",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.teamx-v1.6.3-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-ar.teamx-v1.6.37.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/ar/teamx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.teamx-v1.6.3.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-ar.teamx-v1.6.37.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060003",
-        "versionName": "1.6.3",
+        "versionCode": "1060037",
+        "versionName": "1.6.37",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "4110737012647435874",
             "name": "Team X",
             "language": "ar",
-            "homeUrl": "https://olympustaff.com",
+            "homeUrl": "https://fareeqx.com",
             "mirrorUrls": []
           }
         ]
@@ -1406,13 +2317,13 @@
         "name": "Atsumaru",
         "packageName": "eu.kanade.tachiyomi.extension.en.atsumaru",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.atsumaru-v1.4.29-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.atsumaru-v1.6.30.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/atsumaru/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.atsumaru-v1.4.29.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.atsumaru-v1.6.30.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040029",
-        "versionName": "1.4.29",
+        "extensionLib": "1.6",
+        "versionCode": "1060030",
+        "versionName": "1.6.30",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1428,13 +2339,13 @@
         "name": "Kagane",
         "packageName": "eu.kanade.tachiyomi.extension.en.kagane",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.kagane-v1.6.55-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.kagane-v1.6.56.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/kagane/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.kagane-v1.6.55.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.kagane-v1.6.56.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060055",
-        "versionName": "1.6.55",
+        "versionCode": "1060056",
+        "versionName": "1.6.56",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1450,13 +2361,13 @@
         "name": "MangaGo",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangago",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mangago-v1.4.11-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mangago-v1.6.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/mangago/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mangago-v1.4.11.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mangago-v1.6.46.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040011",
-        "versionName": "1.4.11",
+        "extensionLib": "1.6",
+        "versionCode": "1060046",
+        "versionName": "1.6.46",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1472,13 +2383,13 @@
         "name": "MangaTaro",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangataro",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mangataro-v1.4.9-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mangataro-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/mangataro/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mangataro-v1.4.9.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mangataro-v1.6.2.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040009",
-        "versionName": "1.4.9",
+        "extensionLib": "1.6",
+        "versionCode": "1060002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1494,13 +2405,13 @@
         "name": "MKissa",
         "packageName": "eu.kanade.tachiyomi.extension.en.mkissa",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mkissa-v1.6.26-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.mkissa-v1.6.27.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/mkissa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mkissa-v1.6.26.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.mkissa-v1.6.27.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "1060026",
-        "versionName": "1.6.26",
+        "versionCode": "1060027",
+        "versionName": "1.6.27",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1516,13 +2427,13 @@
         "name": "Toonz",
         "packageName": "eu.kanade.tachiyomi.extension.en.toonz",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.toonz-v1.4.9-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.toonz-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/toonz/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.toonz-v1.4.9.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.toonz-v1.6.9.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040009",
-        "versionName": "1.4.9",
+        "extensionLib": "1.6",
+        "versionCode": "1060009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1538,13 +2449,13 @@
         "name": "WeebCentral",
         "packageName": "eu.kanade.tachiyomi.extension.en.weebcentral",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.weebcentral-v1.4.3-release.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHRepo@main/apk/tachiyomi-en.weebcentral-v1.6.28.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/marbou92/MHExtensions@main/src/en/weebcentral/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.weebcentral-v1.4.3.jar"
+          "jarUrl": "https://raw.githubusercontent.com/marbou92/MHRepo/main/jar/tachiyomi-en.weebcentral-v1.6.28.jar"
         },
-        "extensionLib": "1.4",
-        "versionCode": "1040003",
-        "versionName": "1.4.3",
+        "extensionLib": "1.6",
+        "versionCode": "1060028",
+        "versionName": "1.6.28",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
